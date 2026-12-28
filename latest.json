@@ -1,0 +1,18 @@
+{
+	"app":	"p6lite",
+	"version":	"0.5",
+	"build":	62,
+	"date":	"2026-12-28",
+	"commit":	"389257b",
+	"notes":	["Первый выпуск"],
+	"linux-x86_64":	{
+		"file":	"linux-x86_64/p6lite-62",
+		"size":	5181144,
+		"blake2b":	"7ccdff75337765b91a5b54b6c0d8c991549d0ac4632bc7acb845babd9b2fd0c8"
+	},
+	"windows-x86_64":	{
+		"file":	"windows-x86_64/P6-Lite-62.exe",
+		"size":	4953102,
+		"blake2b":	"86d79049d3ede0ac6e8e5033f85eef6551efd29ba992f9aa30baeecb0bb190a2"
+	}
+}
