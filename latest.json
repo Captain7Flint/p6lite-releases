@@ -1,18 +1,25 @@
 {
 	"app":	"p6lite",
-	"version":	"0.5",
-	"build":	62,
-	"date":	"2026-12-28",
-	"commit":	"389257b",
-	"notes":	["Первый выпуск"],
+	"version":	"0.6",
+	"build":	76,
+	"date":	"2026-12-29",
+	"commit":	"a902fe0",
+	"notes":	["Режимы «Проекты» и «Финансы», восемь тем", "Ипотека и автомобиль: сравнение вариантов с подсказками по нормам Квебека", "План погашения долгов и подушка безопасности", "Прогноз со сценариями, инфляцией и советом, куда положить деньги", "Пароль вводится дважды, резервные копии файла .bak1–3", "Категории при импорте CSV подбираются сами"],
 	"linux-x86_64":	{
-		"file":	"linux-x86_64/p6lite-62",
-		"size":	5181144,
-		"blake2b":	"7ccdff75337765b91a5b54b6c0d8c991549d0ac4632bc7acb845babd9b2fd0c8"
+		"file":	"linux-x86_64/p6lite-76",
+		"size":	5402520,
+		"blake2b":	"2247ffbd363420adb0c085b5f0473cacab7ccd3a19cd6cf9b895a750006727bd"
 	},
 	"windows-x86_64":	{
-		"file":	"windows-x86_64/P6-Lite-62.exe",
-		"size":	4953102,
-		"blake2b":	"86d79049d3ede0ac6e8e5033f85eef6551efd29ba992f9aa30baeecb0bb190a2"
+		"file":	"windows-x86_64/P6-Lite-76.exe",
+		"size":	5178382,
+		"blake2b":	"fde9952cf0aadd771ea1ca94b21a5bac2d07064ff78c92b599cb945bae2ad9ec"
+	},
+	"android":	{
+		"file":	"android/p6lite-phone-3.apk",
+		"size":	62247,
+		"blake2b":	"a7ab5dd534a87dba78d65a4c80dc5c165da041e23df28bb7a764cd291c5333bc",
+		"versionCode":	3,
+		"versionName":	"1.2"
 	}
 }
