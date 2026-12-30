@@ -1,25 +1,25 @@
 {
 	"app":	"p6lite",
 	"version":	"0.6",
-	"build":	79,
+	"build":	81,
 	"date":	"2026-12-30",
-	"commit":	"a3ba959",
-	"notes":	["Центы видны во всех суммах и не стираются при правке", "Телефон 1.3: вход по отпечатку"],
+	"commit":	"c566017",
+	"notes":	["Телефон 1.3: вход по отпечатку"],
 	"linux-x86_64":	{
-		"file":	"linux-x86_64/p6lite-79",
+		"file":	"linux-x86_64/p6lite-81",
 		"size":	5402520,
-		"blake2b":	"9715a16d7357a01fc2347708cf3d32c65c2548b7fd140dad31d4a64fe8d95650"
+		"blake2b":	"8ab3fd0d82d661064755e39e15db2105864c0f6da280b687c0767f6ee2ce857e"
 	},
 	"windows-x86_64":	{
-		"file":	"windows-x86_64/P6-Lite-79.exe",
+		"file":	"windows-x86_64/P6-Lite-81.exe",
 		"size":	5177870,
-		"blake2b":	"e99637f4a4197299b591368b8ac35b47ae626cb7eb026323ea1696f9d48f6373"
+		"blake2b":	"c1c8d55c810a341ceb95216c599f2e0baf8acb793ff7475bce831617331f33b9"
 	},
 	"android":	{
-		"file":	"android/p6lite-phone-3.apk",
-		"size":	62247,
-		"blake2b":	"a7ab5dd534a87dba78d65a4c80dc5c165da041e23df28bb7a764cd291c5333bc",
-		"versionCode":	3,
-		"versionName":	"1.2"
+		"file":	"android/p6lite-phone-4.apk",
+		"size":	66343,
+		"blake2b":	"9b86340799a02b5ee4e1d93f53ebc723605ff6639092b6845d7534327ddf7c41",
+		"versionCode":	4,
+		"versionName":	"1.3"
 	}
 }
